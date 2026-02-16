@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    height: 100vh;
+    background-color: darkseagreen;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+.box{
+    width: 40vw;
+    background-color:darkslategray;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: fit-content;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.box .heading{
+    color: cyan;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 600;
+    font-size: 2rem;
+    cursor: default;
+    padding: 10px;
+}
+
+.box .input input{
+    border: none;
+    border-radius: 10px;
+    height: 6vh;
+    padding-left: 5px;
+    box-sizing: border-box;
+    width: 20vw;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+
+.box .input img{
+    height: 6vh;
+    width: 5vw;
+    position:absolute;
+    left: 56%;
+    cursor: pointer;
+}
+
+input[type="text"] {
+  border: 1px solid #ccc;
+  transition: background-color 0.3s ease;
+}
+
+input[type="text"]:focus {
+  background-color: #f0f8ff;
+  border: 2px solid mediumseagreen; 
+  outline: none; 
+}
+
+.box .button{
+    padding: 10px;
+}
+
+.box .button button{
+    height: 5vh;
+    width: 10vw;
+    background-color: black;
+    color: whitesmoke;
+    border: none;
+    border-radius: 10px;
+}
+
+.box .button button:active{
+    transform: translateX(2px) translateY(2px);
+}
+
+.box .button button:hover{
+    background-color:forestgreen;
+    cursor: pointer;
+}
+
+.box .alertcontainer{
+    position: fixed;
+    width: 250px;
+    height: 30px;
+    bottom:5%;
+    background-color: crimson;
+    box-shadow: 2px 2px blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:greenyellow;
+    transition: all 0.5s ease;
+    right:40px;
+}
+
+.active.alertcontainer{
+    right: -300px;
+}
